@@ -1,47 +1,33 @@
-function updateClock () {
+(function () {
+    'use strict';
 
-    // Variables to store current time
-    var currentTime = new Date ();
-    var currentHours = currentTime.getHours ();
-    var currentMinutes = currentTime.getMinutes ();
-    var currentSeconds = currentTime.getSeconds ();
- 
-    // Pad the minutes and seconds with leading zeros
-    currentHours = ( currentHours < 10 ? "0" : "" ) + currentHours;
-    currentMinutes = ( currentMinutes < 10 ? "0" : "" ) + currentMinutes;
-    currentSeconds = ( currentSeconds < 10 ? "0" : "" ) + currentSeconds;
- 
-    // Convert the hours component to 12-hour format if needed
-    // currentHours = ( currentHours > 12 ) ? currentHours - 12 : currentHours;
- 
-    // Convert an hours component of "0" to "12"
-    currentHours = ( currentHours == 0 ) ? 12 : currentHours;
- 
-    // Compose the string for display
-    var currentTimeString = currentHours + ":" + currentMinutes + ":" + currentSeconds;
-     
-    // Write time to element 
-    $("#time").html(currentTimeString);     
- }
- 
- function changeBackgroundColor() {
+    var timeElement = document.getElementById('time');
+    var colourElement = document.getElementById('colour');
 
-     // Get value of element
-     var time = $("#time").html()
+    // Pad a number to two digits with a leading zero.
+    function pad(value) {
+        return (value < 10 ? '0' : '') + value;
+    }
 
-     // Remove semi-colons
-     var timeText = time.replace(/[^a-zA-Z 0-9]+/g, "");
+    // Show the current 24-hour time and use its digits as the background colour.
+    function tick() {
+        var now = new Date();
+        var hours = pad(now.getHours());
+        var minutes = pad(now.getMinutes());
+        var seconds = pad(now.getSeconds());
+        var colour = '#' + hours + minutes + seconds;
 
-     // Set background colour
-     $("html").css("background-color", "#" + timeText )
- }
- 
-$(document).ready(function() {
+        timeElement.textContent = hours + ':' + minutes + ':' + seconds;
+        timeElement.setAttribute('datetime', hours + ':' + minutes + ':' + seconds);
+        colourElement.textContent = 'Background colour ' + colour;
+        document.documentElement.style.backgroundColor = colour;
+    }
 
-    // Update clock ever 1 second
-    setInterval('updateClock()', 1000);
+    tick();
 
-    // Change background colour every second
-    setInterval('changeBackgroundColor()', 1000);
-});
-
+    // Align updates to the start of each second so the display never lags.
+    setTimeout(function () {
+        tick();
+        setInterval(tick, 1000);
+    }, 1000 - (Date.now() % 1000));
+}());
