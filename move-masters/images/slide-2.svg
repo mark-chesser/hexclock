@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-hidden="true">
+  <rect width="1600" height="700" fill="#dff0fb"/>
+  <rect y="520" width="1600" height="180" fill="#8a96a3"/>
+  <g stroke="#f4f4f4" stroke-width="10" stroke-dasharray="60 50"><line x1="0" y1="620" x2="1600" y2="620"/></g>
+  <!-- houses -->
+  <g><rect x="80" y="260" width="300" height="260" fill="#b9714f"/><path d="M60 270 L230 150 L400 270z" fill="#5a3b2e"/>
+  <rect x="200" y="400" width="60" height="120" fill="#24364a"/><rect x="120" y="320" width="50" height="50" fill="#fdf2c9"/><rect x="290" y="320" width="50" height="50" fill="#fdf2c9"/></g>
+  <!-- van -->
+  <g transform="translate(860 300)">
+    <rect x="0" y="0" width="460" height="230" rx="14" fill="#0b5fa5"/>
+    <path d="M460 60 h120 l80 90 v80 h-200z" fill="#0a4f8a"/>
+    <path d="M480 80 h90 l60 70 h-150z" fill="#bfe1f7"/>
+    <text x="230" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="56" fill="#fff">MOVE</text>
+    <text x="230" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="56" fill="#ffc83d">MASTERS</text>
+    <rect x="0" y="210" width="660" height="30" fill="#073e6c"/>
+    <circle cx="120" cy="245" r="50" fill="#1d1d1d"/><circle cx="120" cy="245" r="20" fill="#bbb"/>
+    <circle cx="540" cy="245" r="50" fill="#1d1d1d"/><circle cx="540" cy="245" r="20" fill="#bbb"/>
+  </g>
+</svg>

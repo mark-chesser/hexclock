@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-hidden="true">
+  <rect width="1600" height="700" fill="#f3ece2"/>
+  <rect y="560" width="1600" height="140" fill="#c9a27a"/>
+  <rect x="1150" y="120" width="260" height="200" fill="#bfe1f7" stroke="#fff" stroke-width="14"/>
+  <g fill="#c89157" stroke="#8a5d31" stroke-width="4">
+    <rect x="200" y="380" width="260" height="180"/><rect x="480" y="400" width="220" height="160"/>
+    <rect x="260" y="230" width="200" height="150"/><rect x="740" y="330" width="300" height="230"/>
+    <rect x="800" y="200" width="200" height="130"/><rect x="1080" y="420" width="220" height="140"/>
+  </g>
+  <g fill="#e7c48d"><rect x="200" y="380" width="260" height="22"/><rect x="480" y="400" width="220" height="22"/><rect x="740" y="330" width="300" height="24"/><rect x="1080" y="420" width="220" height="22"/></g>
+  <g font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#5b3a1c" text-anchor="middle">
+    <text x="330" y="480">KITCHEN</text><text x="890" y="455">LOUNGE</text><text x="900" y="275">BOOKS</text><text x="1190" y="500">FRAGILE</text>
+  </g>
+  <path d="M1170 515 l20 -30 l20 30z" fill="#b8322a"/>
+</svg>
